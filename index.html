@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Bites | College Canteen</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Google Fonts for modern clean typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Header Section -->
+  <header class="navbar">
+    <div class="nav-container">
+      <div class="logo">
+        <span class="logo-icon">🍔</span>
+        <div>
+          <h1>Campus Bites</h1>
+          <p class="tagline">Official College Canteen</p>
+        </div>
+      </div>
+      <a href="#cart-section" class="cart-pill-link">
+        🛒 Cart <span id="cart-counter-badge" class="badge">0</span>
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero / Banner -->
+  <section class="hero-banner">
+    <div class="banner-content">
+      <h2>Fresh, Tasty & Affordable Meals for Students!</h2>
+      <p>Browse our canteen menu, pick your favorite snacks, and calculate your total instantly.</p>
+    </div>
+  </section>
+
+  <!-- Main Container -->
+  <main class="main-layout">
+    <!-- Menu Section -->
+    <section class="menu-section">
+      <div class="section-header">
+        <h2>Available Food Items</h2>
+        <span class="sub-text">Handcrafted daily for campus students</span>
+      </div>
+
+      <!-- Food items injected dynamically by script.js -->
+      <div class="food-grid" id="food-grid">
+        <!-- Dynamic Cards Will Render Here -->
+      </div>
+    </section>
+
+    <!-- Cart Section -->
+    <aside class="cart-section" id="cart-section">
+      <div class="cart-card">
+        <div class="cart-header">
+          <h3>Your Order Summary</h3>
+          <span class="cart-icon-indicator">🧾</span>
+        </div>
+
+        <!-- Cart items list -->
+        <div id="cart-items-container" class="cart-items-list">
+          <!-- Populated dynamically via JavaScript -->
+        </div>
+
+        <!-- Order Summary & Bill -->
+        <div class="cart-summary" id="cart-summary">
+          <div class="summary-line">
+            <span>Subtotal</span>
+            <span id="subtotal-amount">₹0.00</span>
+          </div>
+          <div class="summary-line">
+            <span>Student Discount (5%)</span>
+            <span id="discount-amount" class="text-green">-₹0.00</span>
+          </div>
+          <hr class="divider" />
+          <div class="summary-line total-line">
+            <span>Total Bill:</span>
+            <span id="total-bill" class="total-price">₹0.00</span>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="cart-actions">
+            <button id="clear-cart-btn" class="btn btn-secondary" onclick="clearCart()">
+              🗑️ Clear Cart
+            </button>
+            <button id="order-now-btn" class="btn btn-primary" onclick="handlePlaceOrder()">
+              ✅ Place Order
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Toast Notification Popup -->
+  <div id="toast" class="toast">Item added to cart!</div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2026 Campus Bites - College Canteen Project | Built with HTML, CSS & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
